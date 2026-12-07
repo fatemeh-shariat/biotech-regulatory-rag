@@ -223,3 +223,6 @@ __marimo__/
 
 # Raw documents (download from official sources, see source list)
 data/raw/**/*.pdf
+
+data/raw/
+data/processed/
