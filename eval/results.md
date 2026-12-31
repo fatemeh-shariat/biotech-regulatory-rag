@@ -20,3 +20,21 @@ Test set: 8 answerable questions, page-level matching.
 | q07 | 1 |
 | q08 | 9 |
 | q09 | 1 |
+
+
+## Answer quality baseline
+
+Model: gpt-4.1-mini, temperature 0. Graded manually against reference answers.
+
+| Metric | Value |
+|--------|-------|
+| Correct refusals (unanswerable) | 2/2 |
+| Correct answers (answerable)    | 5/8 |
+
+Failures:
+- q02: wrong criterion (integration instead of persistence); gold page ranked 7.
+- q04: listed the study goals instead of the three modifications; gold page ranked 1.
+- q08: did not report the reference fold ranges; gold page ranked 9.
+
+Note: q09 counted as correct but omits the open-question caveat.
+
